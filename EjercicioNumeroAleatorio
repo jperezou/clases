@@ -1,0 +1,41 @@
+package aplicaciones;
+
+import java.util.Scanner;
+import java.util.Random;
+
+public class Ejercicio04 {
+    
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        Random Aleatorio = new Random();
+        
+       
+        int N = Aleatorio.nextInt(40) + 1;
+        int Intentos = 0;
+        int Numero;
+        
+        System.out.println("Adivina el número entre 1 y 40");
+        
+     
+        while (true) {
+            System.out.print("Introduce un número: ");
+            Numero = scanner.nextInt();
+            Intentos++;
+            
+            if (Numero == N) {
+            
+                break;
+            } else if (Numero < N) {
+                System.out.println("MAYOR");
+            } else {
+                System.out.println("MENOR");
+            }
+        }
+        
+  
+        System.out.println("¡Correcto!");
+        System.out.println("Número de intentos: " + Intentos);
+        
+        scanner.close();
+    }
+}
