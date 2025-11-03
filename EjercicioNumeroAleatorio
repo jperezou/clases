@@ -22,6 +22,10 @@ public class Ejercicio04 {
             Numero = scanner.nextInt();
             Intentos++;
             
+            if (Numero < 1 || Numero > 40) {
+                System.out.println("Error: El número debe estar entre 1 y 40.");
+                continue; 
+            }
             if (Numero == N) {
             
                 break;
